@@ -1,4 +1,6 @@
+Required references.
 ```
+KclLibrary.dll
 System.Numerics.dll
 Syroot.BinaryData.dll (in project folder)
 Syroot.Maths.dll (in project folder, only needs for .byml usage that store attribute info)
