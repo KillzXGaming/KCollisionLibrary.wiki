@@ -1,3 +1,11 @@
+Required references (in project folder):
+
+```
+System.Numerics.dll
+Syroot.BinaryData.dll
+Syroot.Maths.dll (only needs for .byml usage that store attribute info)
+```
+
 Namespaces:
 
 ```csharp
