@@ -4,10 +4,11 @@ Namespaces:
 using KclLibrary;
 using System.Numerics;
 ```
-Loading a new KCL file.
+Loading a new KCL file and also saving it.
 
 ```csharp
 KCLFile kclFile = new KCLFile("map.kcl");
+kclFile.Save("savedMap.kcl");
 ```
 
 Turning it into a .obj
