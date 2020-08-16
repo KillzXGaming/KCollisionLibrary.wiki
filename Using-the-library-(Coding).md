@@ -24,9 +24,9 @@ Loading vertex information.
 ```csharp
 KCLFile kclFile = new KCLFile("map.kcl");
 foreach (var model in kclFile.Models) {
-    foreach (var prisim in model.Prisims) {
+    foreach (var Prism in model.Prisms) {
         //Stores 3 vertex positions and a normal
-        Triangle triangle = model.GetTriangle(prisim);
+        Triangle triangle = model.GetTriangle(Prism);
 
         Vector3 positionA = triangle.Vertices[0];
         Vector3 positionB = triangle.Vertices[1];
@@ -34,7 +34,7 @@ foreach (var model in kclFile.Models) {
         Vector3 normal = triangle.Normal;
 
         //The material flag
-        ushort materialAttribute = prisim.CollisionFlags;
+        ushort materialAttribute = Prism.CollisionFlags;
     }
 }
 ```
@@ -54,7 +54,7 @@ var settings = new CollisionImportSettings()
 	MinCubeSize = 128,
 	MaxTrianglesInCube = 50,
 	//Model Settings
-	PrisimThickness = 1,
+	PrismThickness = 1,
 };
 
 //Turn the .obj file into triangles used to make a collision file.
@@ -69,4 +69,14 @@ var settings = new CollisionImportSettings()
 
 KCLFile kclFile = new KCLFile(obj.ToTriangles(), FileVersion.VersionGC, true, settings);
 kclFile.Save("gamecubeCol.kcl");
+```
+
+Checking point hits. Returns the hit prism. (WIP)
+
+```csharp
+KCLFile kclFile = new KCLFile("map.kcl");
+var collisionHit = kclFile.CheckHit(new Vector3(10, 200.15f, 40.0f));
+//Stores Prism and distance info
+var Prism = collisionHit.Prism;
+var dist = collisionHit.Distance;
 ```
