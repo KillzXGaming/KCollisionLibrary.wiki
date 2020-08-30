@@ -1,3 +1,5 @@
+## Creating Presets
+
 KCL collision files use material IDs to apply certain effects to the model of the collision. This can be lava, water, road, particle effects, sounds, and alot more varied options. These IDs are done per game and must be determined by testing out what numbers cause what in game. 
 
 ![](https://i.imgur.com/iqYVOoW.png)
@@ -42,7 +44,7 @@ Example:
 
 ![](https://i.imgur.com/nTpYE0O.png)
 
-Advanced usage.
+## Advanced usage
 
 Specific settings can also be applied. Example:
 
