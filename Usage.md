@@ -4,7 +4,7 @@ Download the zip under assets.
 
 Right click, go to properties, and check unblock just incase.
 
-![](https://i.imgur.com/OxG0B6i.png)
+![](https://i.imgur.com/TQh55H4.png)
 
 Now extract it and open the program.
 
