@@ -3,7 +3,7 @@ Required references.
 KclLibrary.dll
 System.Numerics.dll
 Syroot.BinaryData.dll (in project folder)
-Syroot.Maths.dll
+Syroot.Maths.dll (in project folder)
 BymlExt.dll (in project folder, only needs for .byml usage that can store attribute info)
 ```
 
