@@ -20,6 +20,14 @@ KCLFile kclFile = new KCLFile("map.kcl");
 kclFile.Save("savedMap.kcl");
 ```
 
+Changing platform byte order (little endian for Switch, big endian for Wii U)
+
+```csharp
+var kcl = new KCLFile("map.kcl");
+kcl.ByteOrder = ByteOrder.LittleEndian;
+kcl.Save("mapSwitch.kcl");
+```
+
 Turning it into a .obj
 
 ```csharp
